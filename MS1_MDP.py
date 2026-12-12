@@ -434,7 +434,7 @@ def value_iteration(cfg: ModelConfig, spaces: StateActionSpaces, max_iters=2000,
             V_s += p_dep2 * exp_after_dep2
 
             # In rare case v was set to 1 as fallback (when there are no events),
-            # we should keep V_s defined — the above covers that.
+            # we should keep V_s defined - the above covers that.
 
             V_new[i] = V_s
 

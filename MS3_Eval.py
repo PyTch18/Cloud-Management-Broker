@@ -201,7 +201,7 @@ def main():
     # evaluate
     mdp_res, q_res = evaluate_and_compare(cfg, spaces, policy_mdp, policy_q, n_arrivals=50000)
 
-    print("\nDone — MS3 complete.")
+    print("\nDone - MS3 complete.")
 
 
 if __name__ == "__main__":

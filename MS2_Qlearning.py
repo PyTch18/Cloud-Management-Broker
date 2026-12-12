@@ -296,7 +296,7 @@ def q_learning(cfg: ModelConfig, spaces: StateActionSpaces,
         # optional logging
         if (ep+1) % max(1, episodes//20) == 0:
             elapsed = time.time() - start_time
-            print(f"Episode {ep+1}/{episodes} — total_steps {total_steps} — eps {epsilon_by_step(total_steps):.4f} — elapsed {elapsed:.1f}s")
+            print(f"Episode {ep+1}/{episodes} - total_steps {total_steps} - eps {epsilon_by_step(total_steps):.4f} - elapsed {elapsed:.1f}s")
 
     # derive policy: for each state and arrival type choose argmax action
     policy: Dict[Tuple[int,int], Action] = {}
